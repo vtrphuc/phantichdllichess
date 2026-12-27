@@ -1,0 +1,44 @@
+{
+  "A": {
+    "tieude": "mô hình a (đặc trưng trước ván)",
+    "somautrain": 14170,
+    "somaukiemtra": 3543,
+    "dochinhxactong": 0.6534010725373977,
+    "mocdoanbua": 0.5241320914479255,
+    "dochinhxac": 0.654849827671098,
+    "dophu": 0.7162089391491653,
+    "diemf1": 0.684156378600823,
+    "rocauc": 0.7126735362524921,
+    "manhamlan": [
+      [
+        985,
+        701
+      ],
+      [
+        527,
+        1330
+      ]
+    ]
+  },
+  "B": {
+    "tieude": "mô hình b (thêm đặc trưng từ nước đi)",
+    "somautrain": 14170,
+    "somaukiemtra": 3543,
+    "dochinhxactong": 0.6548123059554051,
+    "mocdoanbua": 0.5241320914479255,
+    "dochinhxac": 0.6592964824120603,
+    "dophu": 0.7065158858373721,
+    "diemf1": 0.6820899402131531,
+    "rocauc": 0.7152588934434869,
+    "manhamlan": [
+      [
+        1008,
+        678
+      ],
+      [
+        545,
+        1312
+      ]
+    ]
+  }
+}
